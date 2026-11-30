@@ -224,6 +224,10 @@
     {
       "slug": "biosphere-build",
       "height": 5200
+    },
+    {
+      "slug": "shambala",
+      "height": 5200
     }
   ]
 }

@@ -60,7 +60,9 @@ export function moonLitPath(phase: number, r: number): string {
   const rr = r - top;
   const waxing = phase < 0.5;
   const f = moonIllumination(phase);
-  const rx = rr * Math.abs(Math.cos(2 * Math.PI * phase));
+  // Rounded so server (Node) and browser render the exact same path: their
+  // Math.cos can differ in the last digit, which breaks hydration.
+  const rx = Math.round(rr * Math.abs(Math.cos(2 * Math.PI * phase)) * 1000) / 1000;
   // Outer edge: semicircle on the lit side; inner edge: the terminator ellipse.
   const outerSweep = waxing ? 1 : 0;
   const innerSweep = f > 0.5 ? outerSweep : 1 - outerSweep;
