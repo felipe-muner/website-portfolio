@@ -1,4 +1,5 @@
-// The 20 portfolio templates, grouped for the switcher and the index page.
+// Every site in the portfolio, grouped for the switcher and the index page: real sites that are
+// live in production first (external: true), then the templates by business type.
 
 export interface PortfolioSite {
   href: string;
@@ -19,6 +20,21 @@ export interface PortfolioGroup {
 }
 
 export const PORTFOLIO: readonly PortfolioGroup[] = [
+  {
+    label: "Live sites",
+    slug: "live",
+    sites: [
+      { href: "https://curryleafvn.com", name: "Curry Leaf", brand: "Curry Leaf Indian Restaurant", detail: "Indian restaurant in Hanoi — dish slideshow, the full 65-dish menu in English & Vietnamese, live 'open now' badge", cover: "/img/layouts/curryleafvn-cover.jpg", external: true },
+      { href: "https://drc-redesign.vercel.app", name: "DRC", brand: "DRC Tire · Da Nang Rubber", detail: "Redesign concept for Vietnam's tyre maker — every product, article and dealer from drc.com.vn, in Vietnamese & English", cover: "/img/layouts/drc-redesign-cover.jpg", external: true },
+      { href: "https://kohphanganguide.com", name: "Koh Phangan Guide", brand: "Koh Phangan Like a Local", detail: "Insider ebook for the island — ten chapters of local picks, bought with one WhatsApp message", cover: "/img/layouts/kohphanganguide-cover.jpg", external: true },
+      { href: "https://nestvote.vercel.app", name: "NestVote", brand: "NestVote", detail: "Where to sleep, eat and work, voted by travellers like you — separate ratings for nomads, volunteers and expats", cover: "/img/layouts/nestvote-cover.jpg", external: true },
+      { href: "https://mgmaircon.vercel.app", name: "MGM Air", brand: "MGM Air Conditioning", detail: "Sunshine Coast air con specialists — rebuild of their site with services, a room-size guide and a quote form", cover: "/img/layouts/mgmaircon-cover.jpg", external: true },
+      { href: "https://sitayavillas.vercel.app", name: "Sitaya", brand: "Sitaya Beachfront Villas", detail: "Beachfront villas on Koh Phangan — live Cloudbeds rates & availability, plus an AI WhatsApp concierge", cover: "/img/layouts/sitayavillas-cover.jpg", external: true },
+      { href: "https://sampan-sigma.vercel.app", name: "Sampan", brand: "Sampan", detail: "Shop of goods from Vietnam, Thailand and China — shop by room, shipped across Brazil", cover: "/img/layouts/sampan-sigma-cover.jpg", external: true },
+      { href: "https://lipemoves.com", name: "Lipe Moves", brand: "Lipe Moves", detail: "Felipe's own movement platform — programs, follow-along classes and a free hips PDF", cover: "/img/layouts/lipemoves.jpg", external: true },
+      { href: "https://reprogramandtransform.com", name: "Reprogram & Transform", brand: "Dominique L. Versini", detail: "Hypnotherapy & RTT practice — how it works, testimonials and free-call booking", cover: "/img/layouts/reprogramandtransform-cover.jpg", external: true },
+    ],
+  },
   {
     label: "Gym & Fitness",
     slug: "gym",
@@ -45,7 +61,6 @@ export const PORTFOLIO: readonly PortfolioGroup[] = [
       { href: "/yoga/v4", name: "Journal", brand: "The Practice Journal", detail: "Editorial agenda, month in type", cover: "/img/layouts/yoga-fold-bw.jpg" },
       { href: "/yoga/v5", name: "Moonday", brand: "Moonday Yoga", detail: "Vermilion & cream, a month planned by the moon", cover: "/img/layouts/yoga-sunset-pose.jpg" },
       { href: "/retreat", name: "Sati", brand: "Sati Retreat", detail: "One quiet column, the day as a vertical rhythm", cover: "/img/layouts/retreat-4.jpg" },
-      { href: "https://lipemoves.com", name: "Lipe Moves", brand: "Lipe Moves", detail: "Felipe's own movement platform — live in production", cover: "/img/layouts/lipemoves.jpg", external: true },
     ],
   },
   {

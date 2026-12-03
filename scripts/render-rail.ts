@@ -23,8 +23,10 @@ interface Manifest {
   shots: Array<{ slug: string; height: number }>;
 }
 
-/** Map slug → display name, so the fake browser URL bar reads nicely. */
-const LABELS = new Map(ALL_SITES.map((s) => [slugFor(s), s.name]));
+/** Map slug → what the fake browser URL bar shows: a real site's host, or a template's name. */
+const LABELS = new Map(
+  ALL_SITES.map((s) => [slugFor(s), s.external ? new URL(s.href).hostname.replace(/^www\./, "") : s.name]),
+);
 
 async function main() {
   const filters = process.argv.slice(2).filter((a) => !a.startsWith("-"));

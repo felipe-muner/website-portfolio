@@ -98,7 +98,8 @@ export const RailClip: React.FC<RailClipProps> = ({ slug, srcWidth, srcHeight, l
               letterSpacing: 0.2,
             }}
           >
-            {label.toLowerCase().replace(/\s+/g, "")}.com
+            {/* A real site's host as is (curryleafvn.com); a template's name as a made-up .com */}
+            {label.includes(".") ? label : `${label.toLowerCase().replace(/\s+/g, "")}.com`}
           </div>
         </div>
 
