@@ -260,6 +260,14 @@
     {
       "slug": "reprogramandtransform",
       "height": 5200
+    },
+    {
+      "slug": "bakery",
+      "height": 5200
+    },
+    {
+      "slug": "gym-v7",
+      "height": 5200
     }
   ]
 }

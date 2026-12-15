@@ -39,6 +39,7 @@ export const PORTFOLIO: readonly PortfolioGroup[] = [
     label: "Gym & Fitness",
     slug: "gym",
     sites: [
+      { href: "/gym/v7", name: "Ballast", brand: "Ballast Training Club", detail: "Island multi-discipline gym — slides floating on mist, photo tiles dealt from a deck, a lens that opens on the gym floor, a training week that runs sideways", cover: "/img/layouts/ballast-cover.jpg" },
       { href: "/gym/v6", name: "Chalk", brand: "Chalk Strength Club", detail: "Iron & chalk — 3D kettlebell slam, live gym clock, plate pricing", cover: "/img/layouts/chalk-cover.jpg" },
       { href: "/gym/v1", name: "Forge", brand: "Forge Strength Club", detail: "Brutalist black & orange, weekly board", cover: "/img/layouts/gym-deadlift.jpg" },
       { href: "/gym/v2", name: "Foundry", brand: "Foundry Gym", detail: "Industrial spec sheet, punch-card matrix", cover: "/img/layouts/gym-bright.jpg" },
@@ -90,6 +91,7 @@ export const PORTFOLIO: readonly PortfolioGroup[] = [
     label: "Local Business",
     slug: "local",
     sites: [
+      { href: "/bakery", name: "Okapi", brand: "Okapi Bakehouse", detail: "Neighbourhood bakery — a tray of this month's six bakes, an oven list that swells as you scroll, a 4 am shift that turns night into sunrise, cakes and gift cards", cover: "/img/layouts/bakery-cover.jpg" },
       { href: "/artist", name: "Vera Lind", brand: "Vera Lind Art", detail: "Visionary painter — a canvas you paint yourself, soul-portrait commissions, prints & hand-painted denim", cover: "/img/layouts/artist-cover.jpg" },
       { href: "/brasa", name: "Brasa", brand: "Brasa Fire Kitchen", detail: "Island open-fire restaurant — 3D charcoal pit you stoke, live kitchen clock, chilli-rated menu, table booking", cover: "/img/layouts/brasa-cover.jpg" },
       { href: "/blacklotus", name: "Black Lotus", brand: "Black Lotus Tattoo", detail: "Island tattoo studio — 3D forearm you place flash on and turn, flash sheet with try-on, three artists, aftercare", cover: "/img/layouts/blacklotus-cover.jpg" },

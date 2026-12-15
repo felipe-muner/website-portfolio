@@ -45,7 +45,7 @@ const BY_SLUG = new Map(ALL.map((e) => [e.slug, e]));
 const LIVE: ShowcaseEntry[] = ALL.filter((e) => e.external);
 
 /** After the live sites, the newest template showpieces lead the /portfolio rail; the rest follow in registry order. */
-const RAIL_LEAD = ["shambala", "artist", "goldenhour", "brasa", "blacklotus", "gym-v6", "yoga-v6", "beanbowl", "aircon"];
+const RAIL_LEAD = ["gym-v7", "bakery", "shambala", "artist", "goldenhour", "brasa", "blacklotus", "gym-v6", "yoga-v6", "beanbowl", "aircon"];
 
 /** Every site — used by the /portfolio scroll rail. */
 export const TEMPLATES: ShowcaseEntry[] = [
