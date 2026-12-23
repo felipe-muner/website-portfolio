@@ -69,6 +69,7 @@ export const PORTFOLIO: readonly PortfolioGroup[] = [
     label: "Villas & Stays",
     slug: "villas",
     sites: [
+      { href: "/divine", name: "Three Rings", brand: "Le Divine Comedie", detail: "Beach hotel, redesign concept — the logo laid in mosaic opens onto the pool, a day told as Inferno, Purgatorio and Paradiso, rooms drawn to scale in tiles, the real menu on a turning plate", cover: "/img/layouts/divine-cover.jpg" },
       { href: "/villa/v1", name: "Azure", brand: "Azure Villas", detail: "Classic luxury, teal & gold", cover: "/img/layouts/villa-pool-palms.jpg" },
       { href: "/villa/v2", name: "Palma", brand: "Palma Guesthouse", detail: "Boutique garden editorial", cover: "/img/layouts/villa-terrace-view.jpg" },
       { href: "/villa/v3", name: "Frame", brand: "Frame Villas", detail: "Minimal architectural, cobalt accents", cover: "/img/layouts/villa-exterior-white.jpg" },

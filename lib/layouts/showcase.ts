@@ -48,7 +48,7 @@ const LIVE: ShowcaseEntry[] = ALL.filter((e) => e.external);
  * Always first, everywhere: the templates built on 8B designs and the ones made in that spirit.
  * Add new ones here.
  */
-const FIRST = ["hypnotherapy", "bakery", "gym-v7", "shambala"].map((slug) => {
+const FIRST = ["divine", "hypnotherapy", "bakery", "gym-v7", "shambala"].map((slug) => {
   const entry = BY_SLUG.get(slug);
   if (!entry) throw new Error(`showcase: unknown first slug "${slug}"`);
   return entry;
@@ -71,6 +71,7 @@ export const TEMPLATES: ShowcaseEntry[] = [
  * Templates not listed here fall back to an auto-panning full-page screenshot.
  */
 export const VIDEO_SLUGS = new Set<string>([
+  "divine",
   "hypnotherapy",
   "bakery",
   "gym-v7",
