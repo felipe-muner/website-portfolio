@@ -99,12 +99,6 @@ export const MENU: Course[] = [
   },
 ];
 
-/** Straight-line-ish bearings, distances by road from the hotel's own contact page. */
-export const PLACES = [
-  { name: "Thong Sala", what: "Town, night market, ferry pier", km: 4.2, min: 7, angle: 200 },
-  { name: "Haad Rin", what: "Full Moon Party, ferry pier", km: 7, min: 12, angle: 38 },
-] as const;
-
 export const FREE = ["Infrared sauna", "Fitness room", "Foosball", "Wi-Fi everywhere", "Parking", "Infinity pool"];
 export const ALSO = ["Swim-up bar", "Sunbeds and pool towels", "Outdoor pool table", "Beach badminton", "Motorbike and car rental", "Tours and transfers", "Money exchange"];
 
