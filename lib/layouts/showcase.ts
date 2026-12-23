@@ -41,17 +41,29 @@ const ALL: ShowcaseEntry[] = PORTFOLIO.flatMap((group) =>
 
 const BY_SLUG = new Map(ALL.map((e) => [e.slug, e]));
 
-/** Real sites live in production (registry order). They always come first, before any template. */
+/** Real sites live in production (registry order). They come right after FIRST, before every other template. */
 const LIVE: ShowcaseEntry[] = ALL.filter((e) => e.external);
 
-/** After the live sites, the newest template showpieces lead the /portfolio rail; the rest follow in registry order. */
-const RAIL_LEAD = ["gym-v7", "bakery", "shambala", "artist", "goldenhour", "brasa", "blacklotus", "gym-v6", "yoga-v6", "beanbowl", "aircon"];
+/**
+ * Always first, everywhere: the templates built on 8B designs and the ones made in that spirit.
+ * Add new ones here.
+ */
+const FIRST = ["hypnotherapy", "bakery", "gym-v7", "shambala"].map((slug) => {
+  const entry = BY_SLUG.get(slug);
+  if (!entry) throw new Error(`showcase: unknown first slug "${slug}"`);
+  return entry;
+});
+const FIRST_SET = new Set(FIRST);
+
+/** After FIRST and the live sites, these showpieces lead the /portfolio rail; the rest follow in registry order. */
+const RAIL_LEAD = ["artist", "goldenhour", "brasa", "blacklotus", "gym-v6", "yoga-v6", "beanbowl", "aircon"];
 
 /** Every site — used by the /portfolio scroll rail. */
 export const TEMPLATES: ShowcaseEntry[] = [
+  ...FIRST,
   ...LIVE,
   ...RAIL_LEAD.map((slug) => BY_SLUG.get(slug)).filter((e): e is ShowcaseEntry => e !== undefined && !e.external),
-  ...ALL.filter((e) => !e.external && !RAIL_LEAD.includes(e.slug)),
+  ...ALL.filter((e) => !e.external && !FIRST_SET.has(e) && !RAIL_LEAD.includes(e.slug)),
 ];
 
 /**
@@ -59,6 +71,10 @@ export const TEMPLATES: ShowcaseEntry[] = [
  * Templates not listed here fall back to an auto-panning full-page screenshot.
  */
 export const VIDEO_SLUGS = new Set<string>([
+  "hypnotherapy",
+  "bakery",
+  "gym-v7",
+  "shambala",
   "curryleafvn",
   "drc-redesign",
   "kohphanganguide",
@@ -109,15 +125,16 @@ export const SHOWCASE_LEAD = [
 
 const LEAD_SET = new Set<string>(SHOWCASE_LEAD);
 
-/** Everything for the /showcase grid: live sites, then the curated lead, then the rest. */
+/** Everything for the /showcase grid: FIRST, then live sites, then the curated lead, then the rest. */
 export const SHOWCASE: ShowcaseEntry[] = [
+  ...FIRST,
   ...LIVE,
   ...SHOWCASE_LEAD.map((slug) => {
     const entry = BY_SLUG.get(slug);
     if (!entry) throw new Error(`showcase: unknown lead slug "${slug}"`);
     return entry;
   }),
-  ...ALL.filter((e) => !e.external && !LEAD_SET.has(e.slug)),
+  ...ALL.filter((e) => !e.external && !FIRST_SET.has(e) && !LEAD_SET.has(e.slug)),
 ];
 
 export const TOTAL = ALL.length;

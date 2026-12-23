@@ -53,6 +53,7 @@ export const PORTFOLIO: readonly PortfolioGroup[] = [
     label: "Yoga & Wellness",
     slug: "yoga",
     sites: [
+      { href: "/hypnotherapy", name: "Unknot", brand: "Reprogram & Transform", detail: "Hypnotherapist, redesign concept — a knot of threads that comes undone as you scroll, one gold strand for the root cause, sessions drawn to length and a message that writes itself", cover: "/img/layouts/unknot-cover.jpg" },
       { href: "/shambala", name: "Shambala", brand: "La Casa Shambala", detail: "Yoga teacher training school in six locations — dusk photo windows, a moon calendar of every 18-day course by location, booking requests, 28 teachers", cover: "/img/layouts/shambala-cover.jpg" },
       { href: "/physio", name: "Hinge", brand: "Hinge Physio & Sports Rehab", detail: "Island physio clinic — framed cell layout, sliced-photo movement lab, sticky 'where does it hurt' browser, call-back form", cover: "/img/layouts/physio-cover.jpg" },
       { href: "/yoga/v6", name: "Stillwater", brand: "Stillwater Yoga", detail: "Dusk lake — 3D stone cairn, a singing bowl to ring, live clock", cover: "/img/layouts/stillwater-cover.jpg" },
