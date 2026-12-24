@@ -47,7 +47,7 @@ export function IslandMap() {
         </svg>
         <span className="here" style={at(HOTEL_AT.x, HOTEL_AT.y)}>Le Divine Comedie</span>
         {PLACES.map((p, i) => (
-          <button key={p.id} type="button" className="pin" data-side={p.side} data-over={p.over} aria-pressed={i === current} style={{ ...at(p.x, p.y), "--i": i } as Vars} onClick={() => { setTouring(false); setCurrent(i); }}>
+          <button key={p.id} type="button" className="pin" data-side={p.side} aria-pressed={i === current} style={{ ...at(p.x, p.y), "--i": i } as Vars} onClick={() => { setTouring(false); setCurrent(i); }}>
             <span>{p.id === "viewpoint" ? "Bottle Beach\nViewpoint" : p.name}</span>
           </button>
         ))}
